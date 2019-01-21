@@ -22,7 +22,11 @@
       
        1.Crear los roles y departamentos necesarios(si no existen aun).    
        2.Dar de alta Agents (Miembros que conformaran al equipo).
-       3. Ir a opción teams --> Add New Team --> Team [Proporcionar datos solicitados] --> Members [Añadir agents] -->Create Team
+       3. Ir a opción --> Teams 
+                      --> Add New Team 
+                      --> Team [Proporcionar datos solicitados] 
+                      --> Members [Añadir agents] 
+                      --> Create Team
 
 
 
